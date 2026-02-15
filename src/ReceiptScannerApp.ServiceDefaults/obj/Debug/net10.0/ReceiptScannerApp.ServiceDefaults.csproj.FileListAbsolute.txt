@@ -1,0 +1,12 @@
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/bin/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.deps.json
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/bin/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.dll
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/bin/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.pdb
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/obj/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.csproj.AssemblyReference.cache
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/obj/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/obj/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.AssemblyInfoInputs.cache
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/obj/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.AssemblyInfo.cs
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/obj/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.csproj.CoreCompileInputs.cache
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/obj/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.dll
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/obj/Debug/net10.0/refint/ReceiptScannerApp.ServiceDefaults.dll
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/obj/Debug/net10.0/ReceiptScannerApp.ServiceDefaults.pdb
+/Users/alainranger/sources/ollamatest/ReceiptScannerApp/src/ReceiptScannerApp.ServiceDefaults/obj/Debug/net10.0/ref/ReceiptScannerApp.ServiceDefaults.dll

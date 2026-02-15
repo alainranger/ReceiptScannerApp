@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             x:Class="ReceiptMobile.MainPage">
+
+    <VerticalStackLayout Padding="20"
+                         Spacing="20">
+
+        <toolkit:CameraView x:Name="cameraView"
+                            HeightRequest="400"/>
+
+        <Button Text="Scanner le reçu"
+                Clicked="ScanClicked"/>
+
+        <ScrollView>
+            <Label x:Name="resultLabel"
+                   FontFamily="Courier"
+                   FontSize="14"/>
+        </ScrollView>
+
+    </VerticalStackLayout>
+
+
+</ContentPage>
